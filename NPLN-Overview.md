@@ -20,6 +20,8 @@ The `npln-tenant-id` field is always required. The `authorization` and `uid` fie
 
 If the metadata is invalid, the server returns status code 12 (Unimplemented) or 14 (Unavailable).
 
+The official library sets the user agent to `grpc-c++/1.31.1 grpc-c/11.0.0 (nintendo; chttp2)`.
+
 ## List of services
 Services are never modified in a backward incompatible way, but new methods and services may be added in the future.
 
