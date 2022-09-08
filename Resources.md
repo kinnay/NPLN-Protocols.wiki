@@ -2,8 +2,6 @@ NPLN identifies resources by name. A resource name is a path-like string that un
 
 The server always sends the full resource name, but the client may use `current` to refer to the currently active resource (e.g. `tenants/current`).
 
-<a href="google.com" alt="HI">test</a>
-
 | Resource Type | Name |
 | --- | --- |
 | `nn.npln.auth.v1.Account` | `accounts/<id>` |
